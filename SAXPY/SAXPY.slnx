@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SAXPY/SAXPY.vcxproj" Id="fb70510b-3dea-46ad-9cd0-95eeb511e54d" />
+</Solution>
