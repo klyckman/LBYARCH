@@ -1,4 +1,7 @@
-﻿## Benchmark results
+## Disclaimer
+WE removed the other values, like 2^30, since our machines could only consistently handle 2^28, and even then, it wasn't running as reliably as we'd like. 
+ 
+ ## Benchmark results
 
 We built the benchmark from the x64 Visual Studio developer command prompt using MSVC `/O2` for C and NASM `-f win64` for assembly. Each result is the average of 30 timed calls to the kernel, excluding setup, printing, and correctness checks.
 
