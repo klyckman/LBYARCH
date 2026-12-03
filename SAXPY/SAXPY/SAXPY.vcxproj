@@ -149,6 +149,15 @@
   <ItemGroup>
     <ClCompile Include="..\..\chello.c" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="readme.md">
+      <SubType>
+      </SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Correctness_Evidence.jpg" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

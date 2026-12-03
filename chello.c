@@ -156,7 +156,7 @@ static int check_example(void) {
 
     saxpy_c(n, a, x, y, z_c);
     saxpy_asm(n, a, x, y, z_asm);
-
+ 
     for (int i = 0; i < n; i++) {
         printf("Z[%d]  C = %.1f  ASM = %.1f\n", i, z_c[i], z_asm[i]);
 
