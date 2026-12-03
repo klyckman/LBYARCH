@@ -18,5 +18,4 @@ Both kernels produced the expected sample outputs of 13.0, 16.0, and 19.0. The C
 
 ## Correctness Evidence
 
-(docs/c-correctness.png)
-
+![Correctness Evidence for C & Assembly](docs/Correctness_Evidence.jpg)
