@@ -27,3 +27,22 @@ Both kernels produced the expected sample outputs of 13.0, 16.0, and 19.0. The C
 ![Yasuda Correctness Evidence Image](docs/Yasuda_Correctness_Evidence.png)
 
 ## Benchmark Results - Mejia
+
+We ran the same C and x86-64 NASM kernels on a second machine with 4 GB of RAM. The largest vector tested on this machine was 2^27. Each time below is the average of 30 timed kernel calls, excluding initialization, printing, and correctness checks.
+
+| Vector size | Elements | C average (ms) | NASM average (ms) | C time reduction vs. NASM |
+| --- | ---: | ---: | ---: | ---: |
+| 2^20 | 1,048,576 | 2.850433 | 1.507860 | −89.04% |
+| 2^24 | 16,777,216 | 56.915550 | 29.251113 | −94.58% |
+| 2^27 | 134,217,728 | 291.621747 | 159.327253 | −83.03% |
+
+### Performance analysis
+
+NASM had the lower average execution time at all three sizes in this Debug x64 run. At 2^27, NASM averaged 159.33 ms and C averaged 291.62 ms, a difference of 132.29 ms per call. The negative percentages mean C took more time than NASM, using NASM's time as the baseline. The two machines used different C build settings, so each table describes performance on its own machine and build.
+
+### Correctness
+
+Both kernels produced 13.0, 16.0, and 19.0 for the three-element example. At each benchmark size, the program displayed the first ten results from both kernels and checked every element. All three C checks passed, and NASM matched C at every index, including all 134,217,728 elements at 2^27.
+
+## Correctness Evidence
+![Mejia Correctness Evidence Image](docs/Mejia_Correctness_Evidence.png)
