@@ -199,7 +199,7 @@ int main(void) {
 
     if (benchmark_vectors(20, frequency.QuadPart) != BENCHMARK_OK ||
         benchmark_vectors(24, frequency.QuadPart) != BENCHMARK_OK ||
-        benchmark_vectors(28, frequency.QuadPart) != BENCHMARK_OK) {
+        benchmark_vectors(27, frequency.QuadPart) != BENCHMARK_OK) {
         return EXIT_FAILURE;
     }
 

@@ -1,4 +1,7 @@
 ﻿## Disclaimer
+WE removed the other values, like 2^30, since our machines could only consistently handle 2^28, and even then, it wasn't running as reliably as we'd like. 
+ 
+ ## Benchmark results
 
 We did not include other values such as ^30 due to machine specs preventing us from doing so. RAM is very expensive.
 
