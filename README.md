@@ -1,5 +1,8 @@
 ﻿# SAXPY Benchmark Results
 
+ demo https://youtu.be/crYi691GeVM
+ 
+
 We ran the C and x86-64 NASM implementations of SAXPY on two machines. Yasuda completed the benchmark at `2^28` elements, and Mejia completed it at `2^27` elements on a machine with 4 GB of RAM.
 
 Each table reports the average execution time in milliseconds over 30 timed calls per kernel at each vector size. Timing covered only the kernel call. Memory allocation, input initialization, printing, and correctness checks took place outside the timed interval.
